@@ -1,14 +1,5 @@
-Hi Team,
+Follow-up on RITM03421054 – TIP/ESL Production Test User Creation
 
-I’m investigating how to obtain the PerfUsers list for TIP application load testing using LRE.
+Just wanted to check if there are any updates on ticket RITM03421054 regarding the creation of test users for TIP/ESL performance testing.
 
-I have access to the Semantic_COE_TIP project and checked the existing scripts and parameter files. I found sample user data, but couldn’t identify the actual TIP PerfUsers list.
-
-Could you please confirm:
-
-1. Do we already have dedicated performance-testing users for TIP?
-2. Which team maintains these accounts?
-3. Can we reuse an existing approved user pool, or do we need to request new test accounts?
-4. Is there an approved location or process for accessing the user list?
-
-Thanks!
+Could you please share the current status?
