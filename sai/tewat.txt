@@ -1,7 +1,351 @@
+
+You're in Meeting in "Core Team" on another device. Want to join on this one?
+Join call
+
+1 new activity
+1 new notification
+Has context menu
+Chat
+
+
+
+
+Unread
+Channels
+Chats
+Meeting chats
+
+Unread messageLast messageGroup chatMeeting chatChatPersonal at mentionEveryone at mentionImportantUrgentDraftDraftMutedMeeting in progressMeet now in progressYou can't send messages because you are not a member of the chat.You cannot send messages to this botPrivateSharedHas context menuChannel at mentionTeam at mentionPersonal at mentionUnreadUnreadMeeting in progressUnreadChannelTeamHas pinned messagesSee moreCommunityTemporarily shownHas context menuBadged chatBadged chats
+Has context menu
+
+Teams and channels
+
+Das, Rijuta
+Halbert, John
+Konduru, Hemeshwar
++4
+
+
+Chat
+
+Shared
+
+Notes
+
+Recap
+
+Has context menu
+
+Meet now
+
+
+7
+
+
+
+Message List
+Konduru, Hemeshwar (Contractor) added Norton, Kevin and 3 others to the chat.
+Hi  Norton, Kevin ,    We are trying to tes... by Konduru, Hemeshwar (Contractor)
+Konduru, Hemeshwar (Contractor)
+11/24 11:03 AM
+
+Hi Norton, Kevin, 
+
+ 
+
+We are trying to test our Enterprise Semantic Layer application in PLAB (Automation Testing platform) and need prod Entra test users to be created under our project.
+
+ 
+
+Example - PRODATLTEST004@t-mobile.com This prod test users is username and password authenticated who's password changes everyday in CyberArk safe and the PLAB person fetches the password from CyberArk -> gets AD token of our App and run the test script.
+
+ 
+
+We would like to create the same type of Prod test users under ESL team to run with PLAB. We only need the Prod Tests users under TMO tenant as all our applications use Power BI (which natively has prod only) Authentication.
+
+ 
+
+We asked the Entra Admin team they mentioned DSS team can help us, can you please tell us the steps to follow or point us to the right team that can help us
+
+Hi  Norton, Kevin  & savaram, nagaraju (Ra... by Raut, Amol Vitthal (Contractor)
+12/1 7:09 AM
+Raut, Amol Vitthal (Contractor)
+
+Hi Norton, Kevin & savaram, nagaraju (Raj), just checking if you had a chance to look at Hemu's not..What's the process to request prod Entra test users and is DSS the right team to approach? Thanks
+
+savaram, nagaraju (Raj) added Townsend, Michael to the chat and shared all chat history.
+will look into this internally by savaram, nagaraju (Raj)
+savaram, nagaraju (Raj)
+12/1 7:36 AM
+
+will look into this internally
+
+
+❤️
+1 Heart reaction.
+
+magenta_thank_you
+1 magenta_thank_you reaction.
+
+and get back by savaram, nagaraju (Raj)
+savaram, nagaraju (Raj)
+12/1 7:36 AM
+
+and get back
+
+savaram, nagaraju (Raj) added Halbert, John to the chat and shared all chat history.
+Halbert, John what is the policy for test ... by savaram, nagaraju (Raj)
+savaram, nagaraju (Raj)
+12/1 7:47 AM
+
+Halbert, John what is the policy for test accounts on TMOUSA tenant
+
+Can either:   invite PRD account as a guest... by Halbert, John
+Halbert, John
+12/1 8:54 AM
+
+Can either:
+
+ 
+
+invite PRD account as a guest user and make it a member
+
+or
+
+create a user in GSMTEST which will be sync'd as a user with a *@tmobilenet.com UPN
+
+ 
+
+both should be facilitated by IDM ISAM Operational Support they have the process as part of their app onboarding and I believe the "default" is the guest approach because it's less friction
+
+Thanks for the info Halbert, John , the ap... by Konduru, Hemeshwar (Contractor)
+Konduru, Hemeshwar (Contractor)
+Tuesday 8:58 AM
+
+Thanks for the info Halbert, John, the applications we're trying to test are internal only and use Power BI tokens for user/test user access. Power BI natively doesn't support any NPEs so *@tmobilenet.com will not work in our case.
+
+ 
+
+We can try the first approach you've mentioned - the guest user will be a TMO tenant user?
+
+Correct.   submit an IT Service Request usi... by Halbert, John
+Halbert, John
+12/1 8:59 AM
+
+Correct.
+
+ 
+
+submit an IT Service Request using the link below:
+
+ 
+
+https://compass.t-mobile.com/compass?id=sc_cat_item&table=sc_cat_item&sys_id=ecf7bff61b2602101a29eb…
+
+ 
+
+Assignment group: IDM ISAM Operational Support
+
+An engineer on that team will pick up the request once submitted.
+
+ 
+
+For follow-up, please contact isam_oe@t-mobile.com
+
+
+Compass
+
+
+Submit a Request
+
+Get quick solutions by submitting a request and track it as it progresses
+
+
+View Request
+
+👍
+1 Like reaction.
+
+i will take a look on it and come back..tha... by Raut, Amol Vitthal (Contractor)
+12/1 9:01 AM
+Raut, Amol Vitthal (Contractor)
+
+i will take a look on it and come back..thank you John.
+
+Hi Halbert,   John  , what we should keep ... by Raut, Amol Vitthal (Contractor)
+Wednesday 10:10 AM
+Raut, Amol Vitthal (Contractor)
+
+Hi Halbert, John , what we should keep in Service Instance i am not getting any value in dropdown 
+
+image
+
+ 
+
+it really doesn't matter, just populate it ... by Halbert, John
+Halbert, John
+Wednesday 10:12 AM
+
+it really doesn't matter, just populate it with whatever is most appropriate
+
+00000 - Production by Halbert, John
+Halbert, John
+Wednesday 10:12 AM
+
+00000 - Production
+
+
+👍
+1 Like reaction.
+
+Hi Halbert,   John I tried but dropdown is... by Raut, Amol Vitthal (Contractor)
+Wednesday 10:41 AM
+Raut, Amol Vitthal (Contractor)
+
+Hi Halbert, John
+
+I tried but dropdown is not able to fetch anything and its compulsory
+
+ 
+
+image_alt
+
+ 
+
+bug in service now, it's not my form, just ... by Halbert, John
+Halbert, John
+Wednesday 10:48 AM
+
+bug in service now, it's not my form, just choose something
+
+You can't type it in, you have to scroll do... by Norton, Kevin
+Norton, Kevin
+Wednesday 10:49 AM
+
+You can't type it in, you have to scroll down
+
+you can contact Service Now Platform Suppor... by Norton, Kevin
+Norton, Kevin
+Wednesday 10:49 AM
+
+you can contact Service Now Platform Support for support on it
+
+I was able to see and select the service in... by Konduru, Hemeshwar (Contractor)
+Konduru, Hemeshwar (Contractor)
+Wednesday 10:50 AM
+
+I was able to see and select the service instances, will create it. Thanks for checking
+
+Thanks for the assistance, was able to crea... by Konduru, Hemeshwar (Contractor)
+Konduru, Hemeshwar (Contractor)
+Wednesday 10:57 AM
+
+Thanks for the assistance, was able to create the ticket - RITM03421054
+
+
+👍
+1 Like reaction.
+
+Begin quote, Konduru, Hemeshwar (Contractor... by Raut, Amol Vitthal (Contractor)
+Thursday 10:17 AM
+Raut, Amol Vitthal (Contractor)
+
+Konduru, Hemeshwar (Contractor)
+12/2/2026 10:57 AM
+Thanks for the assistance, was able to create the ticket - RITM03421054
+I am taking a follow up on this ticket 
+
+i just mailed to  Link isam_oe@t-mobile.c... by Raut, Amol Vitthal (Contractor)
+Thursday 10:18 AM
+Raut, Amol Vitthal (Contractor)
+
+i just mailed to  isam_oe@t-mobile.com
+
+Begin quote, Halbert, John, 12/1/2026 8:54 ... by Konduru, Hemeshwar (Contractor)
+Konduru, Hemeshwar (Contractor)
+Thursday 11:35 AM
+
+Halbert, John
+12/1/2026 8:54 AM
+Can either: invite PRD account as a guest user and make it a member or create a user in GSMTEST which will be sync'd as a user with a *@tmobilenet.com UPN both should be facilitated by IDM ISAM O…
+Halbert, John the Entra person was not able to create an external user with semantic_layer_perf_user1@t-mobile.com as the domain is internal, what username should we use?
+
+ 
+
+image
+
+ 
+
+We are trying to get set of users created for our project that resembles this Perf user
+
+  IDM ISAM Operational Support will only b... by Halbert, John
+Halbert, John
+Thursday 12:12 PM
+
+ IDM ISAM Operational Support will only be able to create cloud-only users with a UPN of semantic_layer_perf_user1@TMobileUSA.onmicrosoft.com 
+
+ 
+
+if the account must have a domain suffix of @T-Mobile.com, then it needs to be an AD account that us sync'd from on-prem AD to Entra
+
+ 
+
+ 
+
+Link PRODATLTEST004@t-mobile.com is a non-... by Halbert, John
+Halbert, John
+Thursday 12:18 PM
+
+PRODATLTEST004@t-mobile.com is a non-standard account and I am not sure how it was provisioned.
+
+The owner of the account is Rakeshreddy.Madireddy@T-Mobile.com.
+
+I would engage them and find out how the account was requested, and duplicate that process.
+
+Thanks for checking, Rakeshreddy.Madireddy@... by Konduru, Hemeshwar (Contractor)
+Konduru, Hemeshwar (Contractor)
+Thursday 12:23 PM
+
+Thanks for checking, Rakeshreddy.Madireddy@T-Mobile.com's is the manager of testing platform and his team created this 6 years ago and the user creation knowledge is lost. 
+
+ 
+
+"if the account must have a domain suffix of @T-Mobile.com, then it needs to be an AD account that us sync'd from on-prem AD to Entra" - How can we do this?
+
+please read my previous response by Halbert, John
+Halbert, John
+Thursday 12:24 PM
+
+please read my previous response
+
+Link PRODATLTEST004@t-mobile.com is a non-... by Halbert, John
+Halbert, John
+Thursday 12:24 PM
+
+PRODATLTEST004@t-mobile.com is a non-standard account and I am not sure how it was provisioned.
+
+
+👍
+1 Like reaction.
+
+Hi John,   Regarding the PerfUsers creation... by Raut, Amol Vitthal (Contractor)
+9:19 AM
+Raut, Amol Vitthal (Contractor)
+
 Hi John,
+
+ 
 
 Regarding the PerfUsers creation for our Semantic Layer project, I understand that IDM ISAM can create cloud-only users with the @TMobileUSA.onmicrosoft.com domain.
 
+ 
+
 Could you please guide us on how to proceed if we need users with the @t-mobile.com domain, similar to PRODATLTEST004?
 
+ 
+
 Also, could you confirm which team we should contact for on-prem AD account creation and synchronization to Entra?
+
+has context menu
+
+
