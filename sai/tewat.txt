@@ -1,9 +1,1 @@
-Hi John and Kevin,
-
-Thanks for the clarification.
-
-We have already raised an IT Service Request (RITM03421054) with IDM ISAM Operational Support for our Semantic Layer PerfUsers requirement.
-
-Could you please confirm if this existing request can be routed to Denis' team for on-prem AD account provisioning, or if we need to follow a different process?
-
-Thanks for your guidance!
+RITM03421054
