@@ -1,9 +1,1 @@
-Hi John,
-
-Just wanted to give you a quick update on the PerfUsers request.
-
-We checked the existing ticket RITM03421054, but it was closed because the ISAM team couldn't create the required @t-mobile.com test users. They suggested reaching out to the SailPoint team.
-
-So I've sent an email to SailPoint Operations to understand the process for creating these users and whether they need to be created in on-prem AD and synced to Entra. I've kept you, Kevin, and Hemu in CC.
-
-We'll take it forward based on their response.
+https://grafana-sos.internal.t-mobile.com/org/serviceaccounts
