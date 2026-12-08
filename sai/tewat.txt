@@ -1,22 +1,9 @@
-ISAMIGASailPointOperations@T-Mobile.com
+Hi John,
 
-Assistance Required – Production PerfUsers Creation for ESL/TIP – RITM03421054
-Hi SailPoint Team,
+Just wanted to give you a quick update on the PerfUsers request.
 
-We are working on creating production Entra ID performance-test users for our Enterprise Semantic Layer (ESL/TIP) application.
+We checked the existing ticket RITM03421054, but it was closed because the ISAM team couldn't create the required @t-mobile.com test users. They suggested reaching out to the SailPoint team.
 
-We need accounts similar to PRODATLTEST004@t-mobile.com that support Power BI authentication and CyberArk password management.
+So I've sent an email to SailPoint Operations to understand the process for creating these users and whether they need to be created in on-prem AD and synced to Entra. I've kept you, Kevin, and Hemu in CC.
 
-We previously raised request RITM03421054 with IDM ISAM Operational Support, but the request was closed with guidance to contact the SailPoint team.
-
-Could you please help us with the following?
-
-1. What is the approved process for creating production test users with an @t-mobile.com UPN?
-2. Do these accounts need to be created in on-premises Active Directory and synchronized to Entra ID?
-3. Which Compass request form and assignment group should we use?
-4. Are any additional approvals or details required from our team?
-
-Please let us know the appropriate next steps or direct us to the responsible team.
-
-Thanks,
-Amol
+We'll take it forward based on their response.
