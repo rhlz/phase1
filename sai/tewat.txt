@@ -1,1 +1,12 @@
 RITM03421054
+Hi Team,
+
+We need to provision production Entra performance-test users for our Enterprise Semantic Layer application, similar to PRODATLTEST004@t-mobile.com.
+
+Based on the guidance from John Halbert and Kevin Norton, IDM ISAM Operational Support is the appropriate team to help with this request.
+
+Could you please confirm the approved process for creating on-prem AD accounts with the @t-mobile.com UPN and synchronizing them to the production Entra tenant?
+
+Please let us know if any additional details or approvals are required.
+
+Thanks!
