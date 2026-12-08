@@ -1,12 +1,14 @@
-RITM03421054
-Hi Team,
+We need to create production Entra ID performance-test users for the Enterprise Semantic Layer (ESL/TIP) application.
 
-We need to provision production Entra performance-test users for our Enterprise Semantic Layer application, similar to PRODATLTEST004@t-mobile.com.
+The accounts should be similar to PRODATLTEST004@t-mobile.com, with an @t-mobile.com UPN, and support Power BI authentication and CyberArk password management.
 
-Based on the guidance from John Halbert and Kevin Norton, IDM ISAM Operational Support is the appropriate team to help with this request.
+Our previous request RITM03421054 was closed by IDM ISAM Operational Support, with instructions to contact the SailPoint team.
 
-Could you please confirm the approved process for creating on-prem AD accounts with the @t-mobile.com UPN and synchronizing them to the production Entra tenant?
+Please search Confluence for:
 
-Please let us know if any additional details or approvals are required.
+1. The SailPoint process for requesting non-standard production test accounts with an @t-mobile.com UPN.
+2. The procedure for creating on-premises Active Directory users synchronized to production Microsoft Entra ID.
+3. The correct Compass request form, support team, or contact details.
+4. Any documentation for creating PerfUsers, PLAB test accounts, or PRODATLTEST-style accounts.
 
-Thanks!
+Please provide the relevant Confluence article links and step-by-step instructions, if available.
