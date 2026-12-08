@@ -1,14 +1,219 @@
-We need to create production Entra ID performance-test users for the Enterprise Semantic Layer (ESL/TIP) application.
+PRODUCTION ENTRA ID PERFORMANCE-TEST USERS FOR ESL/TIP
+Research findings and recommended next steps
+Prepared: December 8, 2026
 
-The accounts should be similar to PRODATLTEST004@t-mobile.com, with an @t-mobile.com UPN, and support Power BI authentication and CyberArk password management.
+PURPOSE
+=======
+Create production Microsoft Entra ID performance-test users for the Enterprise Semantic Layer (ESL/TIP) application, comparable to PRODATLTEST004@t-mobile.com, with an @t-mobile.com UPN, Power BI authentication, and CyberArk password management.
 
-Our previous request RITM03421054 was closed by IDM ISAM Operational Support, with instructions to contact the SailPoint team.
+Previous request: RITM03421054. According to the information you supplied, IDM ISAM Operational Support closed the request and instructed you to contact the SailPoint team.
 
-Please search Confluence for:
+This file consolidates the findings previously shared in this conversation. It is not a new provisioning approval or an independently verified account-creation runbook. Confirm current eligibility, forms, and routing with the documented support teams before submitting a request.
 
-1. The SailPoint process for requesting non-standard production test accounts with an @t-mobile.com UPN.
-2. The procedure for creating on-premises Active Directory users synchronized to production Microsoft Entra ID.
-3. The correct Compass request form, support team, or contact details.
-4. Any documentation for creating PerfUsers, PLAB test accounts, or PRODATLTEST-style accounts.
+KEY FINDING
+===========
+Documentation was found for the on-premises AD -> production Entra provisioning model, SailPoint support contacts, and Compass request forms. A verified, end-to-end procedure specifically authorizing creation of PRODATLTEST-style production test users with an @t-mobile.com UPN was not found.
 
-Please provide the relevant Confluence article links and step-by-step instructions, if available.
+Given the closure of RITM03421054 that you described, the recommended next step is to have SailPoint Operations confirm the non-standard identity type, provisioning owner, and exact catalog item, rather than resubmitting the same request to IDM ISAM Operational Support without clarification.
+
+1. PRODUCTION AD ACCOUNTS SYNCHRONIZED TO ENTRA ID
+================================================
+
+Article: Azure AD
+https://t-mobile.atlassian.net/wiki/spaces/IIOE/pages/350594987/Azure+AD
+
+Article: Active Directory — SailPoint IdentityIQ Integration
+https://t-mobile.atlassian.net/wiki/spaces/IIOE/pages/354915081/Active+Directory+SailPoint+IdentityIQ+Integration
+
+What these articles confirm:
+
+- The Azure AD article describes the flow as:
+  1. Supported identity onboarding.
+  2. On-premises Active Directory account creation.
+  3. Microsoft directory synchronization to Azure AD / Entra ID.
+  4. Aggregation and correlation in SailPoint.
+- SailPoint then governs attributes, group membership, licensing, and account enablement/disablement.
+- The Azure AD article lists direct creation of standard workforce Azure AD users as restricted.
+- The Active Directory integration article identifies AD as a provisioning target, not an authoritative identity source. Its documented identity sources include Workday and Fieldglass.
+- UPN, naming conventions, eligibility, and OU placement are controlled by provisioning rules.
+
+Important limitation:
+These articles support the AD-to-Entra architecture, but they do not explain how to register a synthetic production identity outside normal workforce onboarding. They also do not establish that an arbitrary test account or OU will synchronize into the required production tenant.
+
+2. SUPPORT CONTACTS AND COMPASS ROUTING
+======================================
+
+Primary routing sources:
+
+Article: Entra SNOW Ticketing Process - Operational Excellence
+https://t-mobile.atlassian.net/wiki/spaces/IIOE/pages/347144277/Entra+SNOW+Ticketing+Process+-+Operational+Excellence
+
+Article: Sailpoint Application PoC List
+https://t-mobile.atlassian.net/wiki/spaces/IIOE/pages/49631984/Sailpoint+Application+PoC+List
+
+SailPoint Operations
+--------------------
+Email: ISAMIGASailPointOperations@T-Mobile.com
+Scope: Primary contact to clarify the non-standard production identity process following your referral.
+
+Directory and Security Services (DSS)
+-------------------------------------
+Email: DirectoryAndSecurityServices@T-Mobile.com
+Additional contacts listed in the PoC source:
+- Kenneth.Dean@t-mobile.com
+- Michael.L.Townsend@T-Mobile.com
+Scope: Active Directory coordination.
+
+Entra Access Management Operations
+-----------------------------------
+Email: isamentraamops@T-Mobile.com
+Scope: Entra authentication, synchronization, access-management, and routing questions.
+
+Source qualification:
+The Sailpoint Application PoC List was updated November 19, 2026. Its AD entry covers directory support scenarios; it does not explicitly designate DSS as the fulfillment team for new production PerfUsers.
+
+COMPASS FORMS: CONFIRMED VERSUS CONDITIONAL
+------------------------------------------
+
+A. IT Service Request
+<redacted URL>
+
+Status: Documented general Entra fallback.
+The Entra ticketing article directs customers here when no specific category exists and specifies IDM ISAM Operational Support for general intake.
+
+Important: This is not proof that IDM ISAM Operational Support is the correct fulfillment group for your custom account request, particularly given the previous closure.
+
+B. New Domain Service Account
+<redacted URL>
+
+Status: Confirmed form, but not confirmed for your account type.
+The CyberArk documentation defines this as an AD account named SVC_*. Do not assume it supports interactive PRODATLTEST-style users or Power BI sign-in.
+
+Not verified:
+- A dedicated production test user catalog item.
+- A dedicated PerfUser catalog item.
+- A dedicated non-standard account catalog item.
+- The exact SailPoint assignment-group dropdown value.
+
+3. PERFUSER, PLAB, AND CYBERARK DOCUMENTATION
+==========================================
+
+A. IDM Test Data Management Tool
+https://t-mobile.atlassian.net/wiki/spaces/IIAS/pages/248917644/IDM+Test+Data+Management+Tool
+
+Documents QLAB/PLAB identity creation, including bulk GSMTEST users and subsequent Entra synchronization.
+
+Limitation: Its environment-specific process does not establish production @t-mobile.com account provisioning.
+
+B. Entra Test Account Creation Instructions
+https://t-mobile.atlassian.net/wiki/spaces/Quatro/pages/48300163/Entra+Test+Account+Creation+Instructions
+
+Despite the title, the steps use QLAB/PLAB utilities and explicitly reset passwords in GSMTEST.ORG.
+
+Limitation: This is not a verified production-account procedure.
+
+C. PLAB Test Account Renewal
+https://t-mobile.atlassian.net/wiki/spaces/TDP/pages/201822139/PLAB+Test+Account+Renewal
+
+Documents NPE password renewal, not creation of new production users.
+Documented routing for that NPE process:
+- Assignment group: Directory and Security Services.
+- Configuration item: Performance Center - Development.
+
+Important: Do not copy those routing values into your production request without confirmation.
+
+D. New Domain Service Account Request for CyberArk Onboarding
+https://t-mobile.atlassian.net/wiki/spaces/CA/pages/536634479/New+Domain+Service+Account+Request+for+CyberArk+Onboarding
+
+Documents safe-owner approvals, AD-specific safe policies, and automatic CyberArk onboarding for domain service accounts.
+
+CyberArk onboarding contact: cyberarkadmins@t-mobile.com
+
+Limitation: Applicability to PRODATLTEST users still needs confirmation.
+
+SEARCH LIMITATIONS
+------------------
+A Confluence provisioning runbook could not be verified specifically for:
+- PRODATLTEST004@t-mobile.com.
+- The PRODATLTEST naming pattern.
+- ESL/TIP production PerfUsers.
+
+This means the specific procedure remains unverified; it does not establish that no internal procedure exists.
+
+4. RECOMMENDED STEP-BY-STEP PATH
+==============================
+
+The following is a recommended coordination sequence based on the documentation. It is not a published PerfUser runbook.
+
+STEP 1: CONTACT SAILPOINT OPERATIONS FIRST
+-----------------------------------------
+Email ISAMIGASailPointOperations@T-Mobile.com.
+Reference RITM03421054 and attach the closure instructions.
+Ask them to confirm:
+- The approved identity category for synthetic production test users.
+- Whether an authoritative identity record is required and how it is created.
+- The exact Compass item, assignment group, approvals, and fulfillment owner.
+
+STEP 2: STATE THE ACCOUNT REQUIREMENTS EXPLICITLY
+------------------------------------------------
+Include:
+- Production T-Mobile Entra tenant.
+- @t-mobile.com UPN, modeled on PRODATLTEST004@t-mobile.com.
+- Interactive ESL/TIP and Power BI authentication.
+- CyberArk-managed passwords.
+- Named business owner, purpose, validity period, and decommissioning plan.
+- Required ESL/TIP groups and Power BI permissions, confirmed by the application owner.
+
+STEP 3: CONFIRM THE AD PROVISIONING DESIGN
+-----------------------------------------
+Have SailPoint coordinate with DSS.
+Obtain confirmation of:
+- Approved naming convention.
+- Organizational Unit (OU).
+- UPN suffix.
+- Identity correlation.
+- Production Entra synchronization scope.
+
+STEP 4: SUBMIT THE CONFIRMED COMPASS REQUEST
+-------------------------------------------
+- Use the catalog item and assignment group confirmed by SailPoint.
+- Cross-reference the closed RITM03421054.
+- Do not select the domain-service-account form merely because CyberArk is required.
+- First confirm that the approved account category permits the necessary user authentication.
+
+STEP 5: CONFIRM CYBERARK ONBOARDING SEPARATELY
+---------------------------------------------
+Ask the CyberArk team to validate:
+- Support for this account type.
+- Target safe.
+- Safe-owner approval.
+- Rotation policy.
+- How the test runner will retrieve credentials.
+
+STEP 6: VALIDATE ONE PILOT ACCOUNT FIRST
+---------------------------------------
+Before provisioning the remainder, check:
+- Presence in the production Entra tenant.
+- Exact @t-mobile.com UPN.
+- ESL/TIP login.
+- Power BI authorization.
+- Required group membership.
+- Authentication after an approved password rotation.
+
+5. SUGGESTED MESSAGE TO SAILPOINT
+===============================
+
+To: ISAMIGASailPointOperations@T-Mobile.com
+Subject: Routing confirmation — production ESL/TIP performance-test users — RITM03421054
+
+Hello SailPoint Operations,
+
+IDM ISAM Operational Support closed RITM03421054 and directed us to SailPoint. We need production synthetic user accounts comparable to PRODATLTEST004@t-mobile.com, with an @t-mobile.com UPN, production Entra presence, interactive ESL/TIP and Power BI authentication, and CyberArk-managed passwords.
+
+Please confirm the approved non-standard identity process, exact Compass catalog item and assignment group, required approvals, and whether fulfillment requires on-premises AD creation followed by production Entra synchronization.
+
+Please also confirm whether the New Domain Service Account catalog item is inappropriate because these must function as interactive test users rather than SVC_* service accounts.
+
+Thank you.
+
+END OF REPORT
