@@ -1,1 +1,1 @@
-https://grafana-sos.internal.t-mobile.com/org/serviceaccounts
+https://grafana-sos.internal.t-mobile.com/api/v1/provisioning/alert-rules
